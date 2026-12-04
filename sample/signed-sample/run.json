@@ -1,0 +1,335 @@
+{
+  "label": "Recomputes a WORM export: a named human operator and retention, records chained from a domain genesis with recomputed digests, a matching manifest root and count, and a verification section with an empty tamper list.",
+  "public_key_b64": "5ajg7V/B9rXGFsgBDRQAyxHHkHQeVvx5jHGeV3jTUIg=",
+  "records": [
+    {
+      "checks": [
+        {
+          "detail": "operator 'human:records-officer'",
+          "id": "export.operator",
+          "ok": true
+        },
+        {
+          "detail": "system 'cain.worm_export'",
+          "id": "export.system",
+          "ok": true
+        },
+        {
+          "detail": "format 'cain.worm.v1'",
+          "id": "export.format",
+          "ok": true
+        },
+        {
+          "detail": "created_at 1100.0",
+          "id": "export.created",
+          "ok": true
+        },
+        {
+          "detail": "retention 100000.0 after 1100.0",
+          "id": "export.retention",
+          "ok": true
+        },
+        {
+          "detail": "legal_hold True",
+          "id": "export.legal_hold",
+          "ok": true
+        },
+        {
+          "detail": "seq 1, expected 1",
+          "id": "record.R1.sequence",
+          "ok": true
+        },
+        {
+          "detail": "subject 1111111111111111",
+          "id": "record.R1.subject",
+          "ok": true
+        },
+        {
+          "detail": "at 1010.0",
+          "id": "record.R1.time",
+          "ok": true
+        },
+        {
+          "detail": "stated a372dfb87d8e01dc, recomputed a372dfb87d8e01dc",
+          "id": "record.R1.digest",
+          "ok": true
+        },
+        {
+          "detail": "prev 2aea9f29b9f01688, expected 2aea9f29b9f01688",
+          "id": "record.R1.link",
+          "ok": true
+        },
+        {
+          "detail": "seq 2, expected 2",
+          "id": "record.R2.sequence",
+          "ok": true
+        },
+        {
+          "detail": "subject 2222222222222222",
+          "id": "record.R2.subject",
+          "ok": true
+        },
+        {
+          "detail": "at 1020.0, previous 1010.0",
+          "id": "record.R2.time",
+          "ok": true
+        },
+        {
+          "detail": "stated 420487ea0fe121fc, recomputed 420487ea0fe121fc",
+          "id": "record.R2.digest",
+          "ok": true
+        },
+        {
+          "detail": "prev a372dfb87d8e01dc, expected a372dfb87d8e01dc",
+          "id": "record.R2.link",
+          "ok": true
+        },
+        {
+          "detail": "seq 3, expected 3",
+          "id": "record.R3.sequence",
+          "ok": true
+        },
+        {
+          "detail": "subject 3333333333333333",
+          "id": "record.R3.subject",
+          "ok": true
+        },
+        {
+          "detail": "at 1030.0, previous 1020.0",
+          "id": "record.R3.time",
+          "ok": true
+        },
+        {
+          "detail": "stated ae612b7ccf1a9d55, recomputed ae612b7ccf1a9d55",
+          "id": "record.R3.digest",
+          "ok": true
+        },
+        {
+          "detail": "prev 420487ea0fe121fc, expected 420487ea0fe121fc",
+          "id": "record.R3.link",
+          "ok": true
+        },
+        {
+          "detail": "seq 4, expected 4",
+          "id": "record.R4.sequence",
+          "ok": true
+        },
+        {
+          "detail": "subject 4444444444444444",
+          "id": "record.R4.subject",
+          "ok": true
+        },
+        {
+          "detail": "at 1040.0, previous 1030.0",
+          "id": "record.R4.time",
+          "ok": true
+        },
+        {
+          "detail": "stated 7bcb7905437b38a7, recomputed 7bcb7905437b38a7",
+          "id": "record.R4.digest",
+          "ok": true
+        },
+        {
+          "detail": "prev ae612b7ccf1a9d55, expected ae612b7ccf1a9d55",
+          "id": "record.R4.link",
+          "ok": true
+        },
+        {
+          "detail": "seq 5, expected 5",
+          "id": "record.R5.sequence",
+          "ok": true
+        },
+        {
+          "detail": "subject 5555555555555555",
+          "id": "record.R5.subject",
+          "ok": true
+        },
+        {
+          "detail": "at 1050.0, previous 1040.0",
+          "id": "record.R5.time",
+          "ok": true
+        },
+        {
+          "detail": "stated 1d777420815011ed, recomputed 1d777420815011ed",
+          "id": "record.R5.digest",
+          "ok": true
+        },
+        {
+          "detail": "prev 7bcb7905437b38a7, expected 7bcb7905437b38a7",
+          "id": "record.R5.link",
+          "ok": true
+        },
+        {
+          "detail": "stated 5, recomputed 5",
+          "id": "manifest.count",
+          "ok": true
+        },
+        {
+          "detail": "stated 1",
+          "id": "manifest.first_seq",
+          "ok": true
+        },
+        {
+          "detail": "stated 5",
+          "id": "manifest.last_seq",
+          "ok": true
+        },
+        {
+          "detail": "stated 0bb6897e72c8c5cf, recomputed 0bb6897e72c8c5cf",
+          "id": "manifest.root",
+          "ok": true
+        },
+        {
+          "detail": "stated 0bb6897e72c8c5cf",
+          "id": "verification.root",
+          "ok": true
+        },
+        {
+          "detail": "stated 5, recomputed 5",
+          "id": "verification.checked",
+          "ok": true
+        },
+        {
+          "detail": "tampered []",
+          "id": "verification.no_tampering",
+          "ok": true
+        },
+        {
+          "detail": "chain_complete True",
+          "id": "verification.chain_complete",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.chain_intact",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.export_well_formed",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.manifest_matches",
+          "ok": true
+        },
+        {
+          "detail": "claimed True, computed True",
+          "id": "claims.verification_passed",
+          "ok": true
+        }
+      ],
+      "created_at": "2026-11-13T03:32:53Z",
+      "engine": "a75-026/1.0.0",
+      "extra": {
+        "computed": {
+          "chain_intact": true,
+          "export_well_formed": true,
+          "manifest_matches": true,
+          "verification_passed": true
+        },
+        "first_seq": 1,
+        "last_seq": 5,
+        "legal_hold": true,
+        "records": 5,
+        "retention_until": 100000.0,
+        "root_sha256": "0bb6897e72c8c5cf430d11051dbedf70c328d6db14435feeb25d85d8fd917393"
+      },
+      "failed": [],
+      "label": "Recomputes a WORM export: a named human operator and retention, records chained from a domain genesis with recomputed digests, a matching manifest root and count, and a verification section with an empty tamper list.",
+      "prev_record_hash": "2aea9f29b9f0168825f795968d12b99649a0770fe8082c5f22a862b86e40b6ce",
+      "public_key_b64": "5ajg7V/B9rXGFsgBDRQAyxHHkHQeVvx5jHGeV3jTUIg=",
+      "record_hash": "a3741c0024054377213846115e279c6e794168d3a4e581434e671d76ad6aaa89",
+      "schema": "cain42.a75.wormevidence.record.v1",
+      "signature_b64": "B+5QARv5d+l+Q3CvKWZnvPfhynnX8O5eXtLJ1ali+RWbf+Xl5pNcySRKkuEMMmFdPTLXz9tnZEl6qLL5rGrwBA==",
+      "sku": "CAIN-A75-026",
+      "subject": {
+        "claims": {
+          "chain_intact": true,
+          "export_well_formed": true,
+          "manifest_matches": true,
+          "verification_passed": true
+        },
+        "export": {
+          "created_at": 1100.0,
+          "format": "cain.worm.v1",
+          "id": "export:2026-11-invoice-approvals",
+          "legal_hold": true,
+          "operator": "human:records-officer",
+          "retention_until": 100000.0,
+          "system": "cain.worm_export"
+        },
+        "manifest": {
+          "count": 5,
+          "first_seq": 1,
+          "last_seq": 5,
+          "root_sha256": "0bb6897e72c8c5cf430d11051dbedf70c328d6db14435feeb25d85d8fd917393"
+        },
+        "records": [
+          {
+            "at": 1010.0,
+            "id": "R1",
+            "kind": "decision",
+            "prev_sha256": "2aea9f29b9f0168825f795968d12b99649a0770fe8082c5f22a862b86e40b6ce",
+            "record_sha256": "a372dfb87d8e01dc331f9361ffafb2cfb231abcce6a7bd7bfc116231b431284d",
+            "seq": 1,
+            "subject_sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+          },
+          {
+            "at": 1020.0,
+            "id": "R2",
+            "kind": "decision",
+            "prev_sha256": "a372dfb87d8e01dc331f9361ffafb2cfb231abcce6a7bd7bfc116231b431284d",
+            "record_sha256": "420487ea0fe121fc2e595eac788c5f7d7efc40e59075b34a253f1d8f51c99d6e",
+            "seq": 2,
+            "subject_sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+          },
+          {
+            "at": 1030.0,
+            "id": "R3",
+            "kind": "execution",
+            "prev_sha256": "420487ea0fe121fc2e595eac788c5f7d7efc40e59075b34a253f1d8f51c99d6e",
+            "record_sha256": "ae612b7ccf1a9d550cf6def292327e39ddf2ee8d77c3b9c919328804f6a68f4b",
+            "seq": 3,
+            "subject_sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+          },
+          {
+            "at": 1040.0,
+            "id": "R4",
+            "kind": "evidence",
+            "prev_sha256": "ae612b7ccf1a9d550cf6def292327e39ddf2ee8d77c3b9c919328804f6a68f4b",
+            "record_sha256": "7bcb7905437b38a723369913d7de21ca18c7607a2ca91ea698d0c43de1cb6ce5",
+            "seq": 4,
+            "subject_sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+          },
+          {
+            "at": 1050.0,
+            "id": "R5",
+            "kind": "approval",
+            "prev_sha256": "7bcb7905437b38a723369913d7de21ca18c7607a2ca91ea698d0c43de1cb6ce5",
+            "record_sha256": "1d777420815011edf2758ff0d8dd6f7864b39e7d0904e148d7350ea0ac6f44fb",
+            "seq": 5,
+            "subject_sha256": "5555555555555555555555555555555555555555555555555555555555555555"
+          }
+        ],
+        "schema": "cain42.a75.wormevidence.review.v1",
+        "verification": {
+          "chain_complete": true,
+          "entries_checked": 5,
+          "recomputed_root_sha256": "0bb6897e72c8c5cf430d11051dbedf70c328d6db14435feeb25d85d8fd917393",
+          "tampered": []
+        }
+      },
+      "subject_sha256": "6c5e4668a2de58a9f930df2a5b2c101bb948185f391fbf54283d77657d1f6ba0",
+      "verdict": "SOUND"
+    }
+  ],
+  "run_hash": "0ea12aa0bf1531d6b90795901b535e42d9aa5b38a1f48b60d8eb0e83a97ed1b6",
+  "schema": "cain42.a75.wormevidence.run.v1",
+  "sku": "CAIN-A75-026",
+  "verdict": "VERIFIED",
+  "verdicts": [
+    "SOUND"
+  ]
+}

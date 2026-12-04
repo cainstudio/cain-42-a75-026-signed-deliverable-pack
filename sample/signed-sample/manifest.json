@@ -1,0 +1,11 @@
+{
+  "files": {
+    "public_key.txt": "97e9015dc558bb5ea190bea28c32ceb2af379d83c107351f00691493e551fb2c",
+    "report.md": "6569f813dcd1dbe3f758afd0897907946f652f73dfbf59c7d4f45afa7f5b15df",
+    "run.json": "f72a7a054fa86c005211e4feccb1b8e9c4636dd3e434085a073b735b6238c505",
+    "verify_offline.py": "bf4277c444e6000cca71a94227cc50d54aec6797f8aecfc957406ee683848c26"
+  },
+  "schema": "cain42.a75.wormevidence.bundle.v1",
+  "sku": "CAIN-A75-026",
+  "verify": "python3 verify_offline.py run.json --pinned-key 5ajg7V/B9rXGFsgBDRQAyxHHkHQeVvx5jHGeV3jTUIg="
+}
